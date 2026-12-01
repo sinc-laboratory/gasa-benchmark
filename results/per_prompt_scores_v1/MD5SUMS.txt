@@ -1,0 +1,12 @@
+3ca1471a1120651987bb9ab653aafb65  scores_v1_control.tar.gz
+dbf1ef5440586c673fedb4e08323cb5a  scores_v1_tangoflux.tar.gz
+f1dd5de8eb0bf21f0b4c42f62e6db2f3  scores_v1_tango2.tar.gz
+ad899e9859c3c3d238764bb70d1c0e66  scores_v1_audioldm2.tar.gz
+12b83e8195f90cd3ff94a610dbba25b0  scores_v1_audiogen.tar.gz
+d5cbbb88d8136db1e2bddf1841c2bcb4  scores_v1_magnet.tar.gz
+d2af587e622826284114eeaa044a4030  scores_v1_ezaudio.tar.gz
+acd28e2357da480e1646d09d345bc70f  scores_v1_audiox.tar.gz
+1be865d0b7b196f47173aa609cd9f043  scores_v1_stableaudio.tar.gz
+d9d17b7dda3c0ef2e24a9051aafbea45  scores_v1_mmaudio.tar.gz
+822d70f079064d55b4b6013ef003e877  scores_v1_sa3sfx.tar.gz
+928024c3705dc59c8b31604058d3291f  scores_v1_sa3medium.tar.gz

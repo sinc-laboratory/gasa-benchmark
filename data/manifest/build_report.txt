@@ -1,0 +1,39 @@
+benchmark run manifest build (genbench_manifest_v0.1)
+csv: benchmark_prompts_v1.csv  md5: 4df897c3ad2cc6c8d2d18b1977b5dd9e  dataset_version: 4df897c3
+prompts: 2500  fields: 25
+clips per model: 2500 (one per row; 2468 unique texts, repeats get occurrence-indexed independent clips)
+queries: 5000 (2 per prompt: p_match + winner)
+control questions (unique text): 3623
+winner probe over prompts: {'dual_pair': 900, 'p_complete': 300, 'p_contrast': 500, 'p_target': 800}
+query counts by probe: {'dual_pair': 900, 'p_complete': 300, 'p_contrast': 500, 'p_match': 2500, 'p_target': 800}
+natural/rare: {'natural': 2147, 'rare': 353}
+per-field prompt counts:
+  acoustic_environment: 100
+  action: 100
+  count: 100
+  direction: 100
+  direction_dynamics: 100
+  distance: 100
+  distance_dynamics: 100
+  duration: 100
+  emotion: 100
+  foreground_background: 100
+  human_specifics: 100
+  location: 100
+  loudness: 100
+  loudness_dynamics: 100
+  material: 100
+  object: 100
+  pitch: 100
+  pitch_dynamics: 100
+  repetition: 100
+  repetition_dynamics: 100
+  style: 100
+  temporal_concurrency: 100
+  temporal_sequence: 100
+  timbre: 100
+  timbre_dynamics: 100
+manifest md5:
+  manifest_prompts.jsonl: 9549ed8f909be643c52c49bea4472eda
+  manifest_queries.jsonl: af09992a12052d29b0db892495b3c455
+  manifest_control.jsonl: 45d68cc647a029d78888130495ce2249

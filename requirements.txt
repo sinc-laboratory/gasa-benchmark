@@ -1,0 +1,10 @@
+torch==2.6.0
+torchaudio==2.6.0
+transformers @ git+https://github.com/huggingface/transformers@08a7ef05bcf9723cb2e58855afb8dc2c799323ff
+accelerate==1.14.0
+soundfile==0.14.0
+librosa==0.11.0
+numpy==2.2.6
+qwen-omni-utils==0.0.9
+decord==0.6.0
+av==17.1.0
