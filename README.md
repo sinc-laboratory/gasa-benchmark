@@ -240,4 +240,4 @@ Open a GitHub issue.
 
 ## License
 
-TBD.
+Code: MIT License (see `LICENSE`). Data (prompts, manifests, result tables, and per-prompt scores): CC BY 4.0.
